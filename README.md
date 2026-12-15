@@ -59,6 +59,7 @@ Platforms and tools for tracking exercise, performance, and physical activity.
 - [Strava](https://www.strava.com/) — Activity tracking platform for running, cycling, and fitness.
 - [MyFitnessPal](https://www.myfitnesspal.com/) — Nutrition and fitness tracking platform.
 - [Nike Training Club](https://www.nike.com/ntc-app) — Fitness app with guided workouts and training plans.
+- [Gymfuse](https://gymfuse.app) — Desktop app that auto-syncs gym equipment data (treadmills, bikes, rowers) to Strava, Garmin Connect, Zwift, and Apple Health via Bluetooth and ANT+.
 
 ## Sleep & Recovery Monitoring
 
