@@ -75,6 +75,7 @@ Open datasets, tools, and research initiatives related to wearable health techno
 - [Open mHealth](https://www.openmhealth.org/) — Open-source framework for integrating digital health data.
 - [PhysioNet](https://physionet.org/) — Repository of physiological data and open research tools.
 - [mHealth Toolbox](https://mhealth.jmir.org/) — Research-focused tools and resources for mobile health applications.
+- [OpenHoop](https://github.com/DarioDML/OpenHoop) — Open source Android and iOS app for WHOOP 5.0 and MG bands that reads the band over Bluetooth and calculates sleep, readiness, training load and stress on the phone, with documented methods and no account or server.
 
 ## Related Awesome Lists
 
