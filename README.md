@@ -67,6 +67,7 @@ Tools and devices focused on sleep quality, recovery, and overall wellness.
 - [Oura Ring](https://ouraring.com/) — Wearable ring for tracking sleep, recovery, and readiness.
 - [Eight Sleep](https://www.eightsleep.com/) — Smart mattress system for sleep tracking and optimization.
 - [SleepScore](https://www.sleepscore.com/) — Sleep tracking and analysis platform.
+- [Telo Health by BlynkAI](https://telo.blynkai.app/) — iPhone and Apple Watch app for reviewing Apple Health sleep, HRV, workouts, and daily recovery trends, with an optional OAuth-authorized MCP connection.
 
 ## Open Source & Research
 
