@@ -41,6 +41,7 @@ Platforms and developer tools for collecting, integrating, and analyzing wearabl
 - [Apple HealthKit](https://developer.apple.com/healthkit/) — Framework for integrating health and fitness data on iOS devices.
 - [CareClinic](https://careclinic.io/features/health-data-integrations/) — Personal health platform that imports Apple Health and Fitbit data and supports Apple Watch check-ins.
 - [Google Fit](https://developers.google.com/fit) — Platform for collecting and analyzing fitness and health data.
+- [Health Vietnam](https://healthvietnam.com/en/ai-agent) — Open multilingual clinical reference and zero-auth remote MCP endpoint (`https://healthvietnam.com/mcp`, `https://healthvietnam.com/agents.md`) with 60 validated clinical calculators and 52 health quizzes across 14 languages.
 - [Samsung Health](https://developer.samsung.com/health) — Platform and APIs for integrating wearable health data.
 - [Human API](https://humanapi.co/) — Unified API for accessing health data from multiple sources.
 
