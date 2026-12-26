@@ -66,6 +66,7 @@ Tools and devices focused on sleep quality, recovery, and overall wellness.
 
 - [Oura Ring](https://ouraring.com/) — Wearable ring for tracking sleep, recovery, and readiness.
 - [Eight Sleep](https://www.eightsleep.com/) — Smart mattress system for sleep tracking and optimization.
+- [GroggyBye](https://apps.apple.com/us/app/groggybye-light-sleep-alarm/id6839351678) — iPhone alarm app that estimates sleep stages from a wearable's Bluetooth heart-rate broadcast and rings during light sleep.
 - [SleepScore](https://www.sleepscore.com/) — Sleep tracking and analysis platform.
 
 ## Open Source & Research
