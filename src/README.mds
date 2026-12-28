@@ -1,41 +1,80 @@
-doc "Awesome Name" {
+doc "Awesome Wearables & Health Monitoring" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
+  | [![DOI](https://zenodo.org/badge/1195479103.svg)](https://doi.org/10.5281/zenodo.19682090) <br />
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
+  |
   | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
   |
-  | > A curated list of resources for
-  |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | > A curated list of wearable devices, platforms, and tools for tracking health, fitness, and biometric data, supporting continuous monitoring and personal health insights.
   |
   | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Wearable Devices" {
+    | Consumer and clinical-grade devices designed to monitor physiological and activity data.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Apple Watch](https://www.apple.com/apple-watch/) — Smartwatch with health tracking features including heart rate, ECG, and activity monitoring.
+    | - [Fitbit](https://www.fitbit.com/) — Wearable devices focused on fitness, sleep, and health tracking.
+    | - [Garmin Wearables](https://www.garmin.com/en-US/c/wearables-smartwatches/) — GPS-enabled wearables for fitness and performance tracking.
+    | - [WHOOP](https://www.whoop.com/) — Wearable system focused on recovery, strain, and sleep analytics.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Health Data Platforms & APIs" {
+    | Platforms and developer tools for collecting, integrating, and analyzing wearable health data.
+    |
+    | - [Aidlab SDK](https://www.aidlab.com/developer) — SDK for collecting raw ECG, respiration, RR intervals and motion from Aidlab chest-worn wearables on Python, Android, Apple platforms, Flutter and Unity.
+    | - [Apple HealthKit](https://developer.apple.com/healthkit/) — Framework for integrating health and fitness data on iOS devices.
+    | - [CareClinic](https://careclinic.io/features/health-data-integrations/) — Personal health platform that imports Apple Health and Fitbit data and supports Apple Watch check-ins.
+    | - [Google Fit](https://developers.google.com/fit) — Platform for collecting and analyzing fitness and health data.
+    | - [Samsung Health](https://developer.samsung.com/health) — Platform and APIs for integrating wearable health data.
+    | - [Human API](https://humanapi.co/) — Unified API for accessing health data from multiple sources.
+  }
+
+  section "Remote Patient Monitoring (RPM)" {
+    | Systems used in clinical and home settings for continuous monitoring of patient health data.
+    |
+    | - [BioIntelliSense](https://biointellisense.com/) — Wearable biosensors for continuous health monitoring.
+    | - [Current Health](https://www.currenthealth.com/) — Remote patient monitoring platform for healthcare providers.
+    | - [Philips Remote Patient Monitoring](https://www.philips.com/healthcare/solutions/remote-patient-monitoring) — Solutions for monitoring patients outside clinical settings.
+  }
+
+  section "Fitness & Activity Tracking" {
+    | Platforms and tools for tracking exercise, performance, and physical activity.
+    |
+    | - [Strava](https://www.strava.com/) — Activity tracking platform for running, cycling, and fitness.
+    | - [MyFitnessPal](https://www.myfitnesspal.com/) — Nutrition and fitness tracking platform.
+    | - [Nike Training Club](https://www.nike.com/ntc-app) — Fitness app with guided workouts and training plans.
+  }
+
+  section "Sleep & Recovery Monitoring" {
+    | Tools and devices focused on sleep quality, recovery, and overall wellness.
+    |
+    | - [Oura Ring](https://ouraring.com/) — Wearable ring for tracking sleep, recovery, and readiness.
+    | - [Eight Sleep](https://www.eightsleep.com/) — Smart mattress system for sleep tracking and optimization.
+    | - [SleepScore](https://www.sleepscore.com/) — Sleep tracking and analysis platform.
+  }
+
+  section "Open Source & Research" {
+    | Open datasets, tools, and research initiatives related to wearable health technologies.
+    |
+    | - [Open mHealth](https://www.openmhealth.org/) — Open-source framework for integrating digital health data.
+    | - [PhysioNet](https://physionet.org/) — Repository of physiological data and open research tools.
+    | - [mHealth Toolbox](https://mhealth.jmir.org/) — Research-focused tools and resources for mobile health applications.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [Awesome Digital Health](https://github.com/brandonhimpfen/awesome-digital-health) — Platforms and tools for healthcare systems and digital health innovation.
+    | - [Awesome Medical AI](https://github.com/brandonhimpfen/awesome-medical-ai) — AI applications in diagnostics, monitoring, and healthcare.
+    | - [Awesome IoT](https://github.com/brandonhimpfen/awesome-iot) — Internet of Things technologies including connected devices and sensors.
   }
 
   section "Contribute" {
@@ -45,17 +84,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
