@@ -35,6 +35,7 @@ Consumer and clinical-grade devices designed to monitor physiological and activi
 
 Platforms and developer tools for collecting, integrating, and analyzing wearable health data.
 
+- [AI Health Export](https://apps.apple.com/us/app/ai-health-export/id6754156359) — iPhone and iPad app that exports selected Apple Health data to CSV for spreadsheet analysis and other personal-data workflows.
 - [Aidlab SDK](https://www.aidlab.com/developer) — SDK for collecting raw ECG, respiration, RR intervals and motion from Aidlab chest-worn wearables on Python, Android, Apple platforms, Flutter and Unity.
 - [Apple HealthKit](https://developer.apple.com/healthkit/) — Framework for integrating health and fitness data on iOS devices.
 - [CareClinic](https://careclinic.io/features/health-data-integrations/) — Personal health platform that imports Apple Health and Fitbit data and supports Apple Watch check-ins.
